@@ -38,10 +38,8 @@ function Quiz({
 
 	return (
 		<div className="quiz-area">
-			<div className="question">
-				{question.todorhoilolt} : {question.ner_tomiyoo}
-			</div>
-
+			<div className="question">{question.todorhoilolt}</div>
+			<p className="ner-tom"> {question.ner_tomiyoo}</p>
 			<div className="options-container">
 				{options.map((option, index) => (
 					<button
@@ -53,7 +51,6 @@ function Quiz({
 					</button>
 				))}
 			</div>
-
 			<div className="progress">
 				Асуулт {questionNumber} / {totalQuestions}
 			</div>
