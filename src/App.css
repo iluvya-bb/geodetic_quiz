@@ -1,38 +1,117 @@
-.App {
-  text-align: center;
+body {
+	font-family:
+		-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial,
+		sans-serif;
+	background-color: #f4f7f6;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	min-height: 100vh;
+	margin: 0;
+	padding: 20px;
+	box-sizing: border-box;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.quiz-container {
+	background-color: #ffffff;
+	border-radius: 12px;
+	box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
+	width: 100%;
+	max-width: 600px;
+	padding: 30px;
+	overflow: hidden;
+	box-sizing: border-box;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+h1 {
+	font-size: 24px;
+	color: #333;
+	text-align: center;
+	margin-top: 0;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+/* Styles for Quiz.js component */
+.question {
+	font-size: 18px;
+	font-weight: 500;
+	color: #444;
+	min-height: 80px;
+	margin-bottom: 25px;
+	line-height: 1.5;
 }
 
-.App-link {
-  color: #61dafb;
+.options-container {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.option-btn {
+	display: block;
+	width: 100%;
+	padding: 15px;
+	font-size: 16px;
+	font-weight: 500;
+	color: #333;
+	background-color: #fdfdfd;
+	border: 2px solid #e0e0e0;
+	border-radius: 8px;
+	text-align: left;
+	cursor: pointer;
+	transition: all 0.2s ease;
+	box-sizing: border-box;
+}
+
+.option-btn:hover {
+	background-color: #f0f4ff;
+	border-color: #4a69bd;
+	color: #4a69bd;
+}
+
+.progress {
+	font-size: 14px;
+	color: #777;
+	text-align: center;
+	margin-top: 25px;
+	font-weight: 500;
+}
+
+/* Styles for Scoreboard.js component */
+.scoreboard {
+	text-align: center;
+}
+
+.scoreboard h2 {
+	font-size: 28px;
+	color: #333;
+	margin-bottom: 10px;
+}
+
+.scoreboard p {
+	font-size: 20px;
+	color: #555;
+	margin-bottom: 30px;
+}
+
+.retry-btn {
+	font-size: 16px;
+	font-weight: 600;
+	color: #fff;
+	background-color: #4a69bd;
+	border: none;
+	border-radius: 8px;
+	padding: 12px 25px;
+	cursor: pointer;
+	transition: background-color 0.2s ease;
+}
+
+.retry-btn:hover {
+	background-color: #3b5594;
+}
+
+/* Loading/Error State */
+.loading-text {
+	text-align: center;
+	font-size: 18px;
+	color: #555;
 }
